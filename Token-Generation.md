@@ -1,5 +1,3 @@
-# Token Generation
-
 To integrate with our Scraper API, you will need to provide a valid **Bearer Token** in the authorization header of each request. This token acts as a security mechanism to ensure that only authorized users can access the API.
 
 ## Generating Your Bearer Token
