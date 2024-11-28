@@ -34,6 +34,8 @@ GET /scrape
 ```
 
 #### **Headers**
+If you already have a token you may use yours or else you can generate it from [Bearer Gen](https://tiwarihardik.github.io/bearergen/)
+
 | Key            | Value                           |
 |-----------------|---------------------------------|
 | Authorization   | Bearer `<your-token>`          |
